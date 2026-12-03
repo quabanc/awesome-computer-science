@@ -44,6 +44,7 @@ This list is currently in progress and probably will continue to be as amazing n
 * [Playground for Building Neural Networks](http://playground.tensorflow.org)
 * [Guide on Back Propogation in Neural Networks (Medium)](https://medium.com/@14prakash/back-propagation-is-very-simple-who-made-it-complicated-97b794c97e5c)
 * [Data Science iPython Notebooks by Donne Martin](https://github.com/donnemartin/data-science-ipython-notebooks#tensor-flow-tutorials)
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Curated robot-learning tools, datasets, benchmarks, and hardware resources.
 
 
 ## Natural Language Processing and Deep Learning
